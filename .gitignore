@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.log
+
+# Modele entraine : donnees biometriques, ne jamais publier
+modele/
+sorties/
+
+# Photos des personnes : elles restent sur ton disque
+imgs/**/*.jpg
+imgs/**/*.jpeg
+imgs/**/*.png
+imgs/**/*.bmp
+imgs/**/*.webp
+imgs/*.jpg
+imgs/*.jpeg
+imgs/*.png
+imgs/*.bmp
+imgs/*.webp
+!imgs/LISEZ-MOI.txt
+
+*.mp4
+*.avi
+venv/
+.venv/
